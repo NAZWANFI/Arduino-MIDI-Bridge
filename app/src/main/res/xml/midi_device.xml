@@ -1,0 +1,11 @@
+<devices xmlns:android="http://schemas.android.com/apk/res/android">
+    <device
+        name="Arduino Virtual MIDI"
+        manufacturer="Arduino Bridge"
+        product="CH340 MIDI"
+        private="false">
+
+        <output-port name="Keyboard MIDI Out"/>
+
+    </device>
+</devices>
